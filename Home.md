@@ -1,0 +1,21 @@
+Welcome to the SemanticNodes wiki!
+
+Créez un répertoire de votre choix dans votre serveur web : 
+cd test
+
+Récupérez l'application avec : 
+git clone https://github.com/fluidlog/SemanticNodes.git
+
+Lancer l'application via l'url : 
+http://localhost/test/SemanticNodes/lesfaitsdesmots/loglink1.1/index.html
+
+Dans le menu du haut (à côté de "Semantic Nodes" en rouge), vous trouverez 2 boutons : 
+* Le premier en partant de la gauche : réinitialise le graphe
+* le deuxième rafraichit le graphe
+
+Un couple de noeud apparait lors de l'initialisation (premier bouton)
+"Tirez" avec la souris sur un des noeuds pour en créer un autre, etc.
+Il est aussi possible de relier 2 noeuds par un lien en lâchant le noeud au dessus d'un autre.
+
+Il y a un bug dans a numérotation lorsqu'on rafraichit le noeud...
+
