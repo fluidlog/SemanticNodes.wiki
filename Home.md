@@ -1,5 +1,8 @@
-Welcome to the SemanticNodes wiki!
+# Welcome to the SemanticNodes wiki!
 
+![Copie d'écran après quelques ajouts de noeuds](http://fluidlog.com/lesfaitsdesmots/loglink1.1/SemanticNodes.png)
+
+# Installation
 Créez un répertoire de votre choix dans votre serveur web : 
 cd test
 
