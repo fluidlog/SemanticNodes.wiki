@@ -27,3 +27,6 @@ Il est aussi possible de relier 2 noeuds par un lien en lâchant le noeud au des
 
 # Architecture
 Consulter le document d'architecture [ici](http://fluidlog.com/lesfaitsdesmots/loglink1.1/SchemaArchitectureSemanticNodes.pdf).
+
+Note : Dans ce document, remplacez "loglink42" (ancien nom de l'application) par "loglink11".
+
