@@ -17,8 +17,10 @@ Dans le menu du haut (à côté de "Semantic Nodes" en rouge), vous trouverez 2 
 * [!] le deuxième rafraichit le graphe
 
 Un couple de noeud apparait lors de l'initialisation (premier bouton)
+
 "Tirez" avec la souris sur un des noeuds pour en créer un autre, etc.
 Il est aussi possible de relier 2 noeuds par un lien en lâchant le noeud au dessus d'un autre.
 
-Il y a un bug dans a numérotation lorsqu'on rafraichit le noeud...
-
+# Bugs connus
+Il y a un bug dans a numérotation et les liaisons entre les noeuds lorsqu'on rafraichit le noeud...
+Il peut y avoir des comportements bizarre sur certains navigateurs lorsqu'on l'utilise à distance...
