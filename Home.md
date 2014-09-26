@@ -26,6 +26,10 @@ Il est aussi possible de relier 2 noeuds par un lien en lâchant le noeud au des
 1. Il peut y avoir des comportements bizarre sur certains navigateurs lorsqu'on l'utilise à distance...
 
 # Architecture
+Cette carto est réalisée en D3js d'après le modèle http://bl.ocks.org/benzguo/4370043
+
+Le serveur est en PHP et utilise une version élaguée de ARC2 (bibliothèque SPARQL) modifié par la société Bordercloud : https://github.com/BorderCloud/SPARQL
+
 Consulter le document d'architecture [ici](http://fluidlog.com/lesfaitsdesmots/loglink1.1/SchemaArchitectureSemanticNodes.pdf).
 
 Note : Dans ce document, remplacez "loglink42" (ancien nom de l'application) par "loglink11".
