@@ -25,8 +25,7 @@ Un couple de nœud apparaît lors de l'initialisation (premier bouton)
 Il est aussi possible de relier 2 nœuds par un lien en lâchant le nœud au dessus d'un autre.
 
 # Bugs connus
-1. Il y a un bug dans a numérotation et les liaisons entre les nœuds lorsqu'on rafraîchit le nœud... (problème corrigé dans la prochaine version, venait de l'ordre des nœuds dans le tableau donné à D3js...)
-1. Il peut y avoir des comportements bizarre sur certains navigateurs lorsqu'on l'utilise à distance...
+1. Problème lors de la suppression des noeuds intermédiaires...
 
 # Architecture
 Cette carto est réalisée en D3js d'après le modèle http://bl.ocks.org/benzguo/4370043
