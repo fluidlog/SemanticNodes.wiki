@@ -2,6 +2,9 @@
 
 ![Copie d'écran après quelques ajouts de noeuds](http://fluidlog.com/lesfaitsdesmots/loglink1.1/SemanticNodes.png)
 
+# Introduction
+Vidéo présentant le projet : http://www.dailymotion.com/video/x26nryc_semantic-nodes-intro_tech
+
 # Installation
 Créez un répertoire de votre choix dans votre serveur web : 
 cd test
