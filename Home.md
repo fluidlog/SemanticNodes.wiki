@@ -19,13 +19,10 @@ Dans le menu du haut (à côté de "Semantic Nodes" en rouge), vous trouverez 2 
 * [0] Le premier en partant de la gauche : réinitialise le graphe
 * [!] le deuxième rafraichit le graphe
 
-Un couple de nœud apparaît lors de l'initialisation (premier bouton)
+Un nœud apparaît au début lors de l'initialisation.
 
 "Tirez" avec la souris sur un des nœuds pour en créer un autre, etc.
 Il est aussi possible de relier 2 nœuds par un lien en lâchant le nœud au dessus d'un autre.
-
-# Bugs connus
-1. Problème lors de la suppression des noeuds intermédiaires...
 
 # Architecture
 Cette carto est réalisée en D3js d'après le modèle http://bl.ocks.org/benzguo/4370043
