@@ -10,7 +10,7 @@ Créez un répertoire de votre choix dans votre serveur web :
 cd test
 
 Récupérez l'application avec : 
-git clone https://github.com/fluidlog/SemanticNodes.git
+git clone --recursive https://github.com/fluidlog/SemanticNodes.git
 
 Lancer l'application via l'url : 
 http://localhost/test/SemanticNodes/lesfaitsdesmots/loglink1.1/index.html
